@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Time420s KEBAB & COFFEE | Langowan Utara</title>
+  <meta name="description" content="Time420s KEBAB & COFFEE adalah cafe kebab dan kopi modern di Langowan Utara, Minahasa. Tempat nongkrong nyaman, menu lezat, dan pelayanan ramah." />
+  <meta name="keywords" content="Cafe Langowan, Kebab Langowan, Coffee Shop Langowan, Time420s Kebab" />
+  <style>
+    :root{--gold:#c59d5f;--dark:#0e0e0e;--card:#1a1a1a}
+    body{margin:0;font-family:'Segoe UI',sans-serif;background:var(--dark);color:#f5f5f5;line-height:1.7}
+    header{height:100vh;background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url('https://images.unsplash.com/photo-1509042239860-f550ce710b93');background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;text-align:center}
+    header h1{font-size:3.5rem;margin-bottom:10px}
+    header p{font-size:1.25rem;max-width:680px;margin:auto}
+    .badge{display:inline-block;margin-bottom:15px;padding:6px 18px;border-radius:20px;background:rgba(197,157,95,.15);color:var(--gold);font-weight:600}
+    .btn{display:inline-block;margin-top:30px;padding:14px 34px;background:var(--gold);color:#111;text-decoration:none;border-radius:40px;font-weight:700;transition:.3s}
+    .btn:hover{transform:scale(1.08)}
+    section{padding:90px 10%}
+    h2{text-align:center;margin-bottom:50px;font-size:2.4rem}
+    .menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:35px}
+    .card{background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 15px 35px rgba(0,0,0,.45);transition:.3s}
+    .card:hover{transform:translateY(-10px)}
+    .card img{width:100%;height:200px;object-fit:cover}
+    .card .content{padding:22px}
+    .price{color:var(--gold);font-weight:700}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .gallery img{width:100%;height:220px;object-fit:cover;border-radius:18px;transition:.3s}
+    .gallery img:hover{transform:scale(1.07)}
+    .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+    .review{background:var(--card);padding:30px;border-radius:20px;box-shadow:0 10px 25px rgba(0,0,0,.4)}
+    .review span{color:var(--gold)}
+    iframe{width:100%;height:380px;border:0;border-radius:24px;box-shadow:0 10px 25px rgba(0,0,0,.4)}
+    footer{background:#000;padding:50px 10%;text-align:center;color:#aaa}
+    .wa-btn{position:fixed;bottom:28px;right:28px;background:#25D366;color:#fff;padding:16px 26px;border-radius:60px;text-decoration:none;font-weight:700;box-shadow:0 12px 25px rgba(0,0,0,.45);z-index:999}
+  
+    @media (max-width: 768px) {
+      header h1 { font-size: 2.4rem; }
+      header p { font-size: 1.05rem; padding: 0 10px; }
+      section { padding: 60px 6%; }
+      h2 { font-size: 1.9rem; }
+      .btn { padding: 12px 26px; font-size: 0.95rem; }
+      .menu { grid-template-columns: 1fr; }
+      .gallery { grid-template-columns: 1fr 1fr; }
+      iframe { height: 300px; }
+      .wa-btn { bottom: 18px; right: 18px; padding: 14px 20px; font-size: 0.9rem; }
+    }
+
+    @media (max-width: 480px) {
+      header { height: 90vh; }
+      header h1 { font-size: 2rem; }
+      .gallery { grid-template-columns: 1fr; }
+      .badge { font-size: 0.75rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>
+    <span class="badge">Kebab & Coffee • Langowan Utara</span>
+    <h1>Time420s KEBAB & COFFEE</h1>
+    <p>Destinasi nongkrong premium dengan sajian kebab lezat dan kopi pilihan. Nyaman, modern, dan cocok untuk semua suasana.</p>
+    <a href="#menu" class="btn">Lihat Menu</a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Time420s+KEBAB+%26+COFFEE" class="btn" style="margin-left:10px;background:#222;color:#fff">Buka di Google Maps</a>
+  </div>
+</header>
+
+<section id="menu">
+  <h2>Menu Unggulan</h2>
+  <div class="menu">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" />
+      <div class="content">
+        <h3>Kopi Susu Tertera</h3>
+        <p>Kopi espresso dengan susu creamy.</p>
+        <p class="price">Rp 18.000</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2" />
+      <div class="content">
+        <h3>Latte Art</h3>
+        <p>Latte lembut dengan sentuhan seni.</p>
+        <p class="price">Rp 22.000</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604908554260-3c9c9e42f3bb" />
+      <div class="content">
+        <h3>Kebab Spesial</h3>
+        <p>Daging panggang dengan saus khas.</p>
+        <p class="price">Rp 25.000</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" />
+      <div class="content">
+        <h3>Snack Platter</h3>
+        <p>Cocok untuk sharing bersama teman.</p>
+        <p class="price">Rp 30.000</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Galeri</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814" />
+    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085" />
+    <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36" />
+    <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb" />
+  </div>
+</section>
+
+<section>
+  <h2>Ulasan Pelanggan</h2>
+  <div class="reviews">
+    <div class="review">
+      <span>★★★★★</span>
+      <p>"Kebabnya enak, kopinya mantap. Tempat nyaman buat nongkrong."</p>
+      <strong>- Pelanggan Lokal</strong>
+    </div>
+    <div class="review">
+      <span>★★★★★</span>
+      <p>"Pelayanan ramah dan suasananya cozy. Recommended di Langowan!"</p>
+      <strong>- Pengunjung</strong>
+    </div>
+    <div class="review">
+      <span>★★★★★</span>
+      <p>"Harga bersahabat, rasa premium. Pasti balik lagi."</p>
+      <strong>- Customer</strong>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Lokasi Kami</h2>
+  <iframe src="https://www.google.com/maps?q=Time420s+KEBAB+%26+COFFEE,+Toraget,+Langowan+Utara,+Minahasa,+Sulawesi+Utara&output=embed"></iframe>
+</section>
+
+<section>
+  <h2>Tentang Kami</h2>
+  <p style="max-width:900px;margin:auto;text-align:center;font-size:1.05rem">
+    <strong>Time420s KEBAB & COFFEE</strong> merupakan cafe modern di Langowan Utara yang menghadirkan perpaduan cita rasa kebab berkualitas dan kopi terbaik.
+    Dengan suasana nyaman dan pelayanan ramah, kami menjadi pilihan tepat untuk bersantai, bekerja, maupun berkumpul bersama teman dan keluarga.
+  </p>
+</section>
+
+<footer>
+  <p><strong>Time420s KEBAB & COFFEE</strong></p>
+  <p>
+    Toraget, Kec. Langowan Utara, Kabupaten Minahasa,<br>
+    Sulawesi Utara 95697
+  </p>
+  <p>Jam Buka: Setiap Hari | 08.00 - 22.00</p>
+  <p style="margin-top:20px;font-size:.9rem">© 2025 Time420s KEBAB & COFFEE • All Rights Reserved</p>
+</footer>
+
+<a class="wa-btn" href="https://wa.me/6281240748463?text=Halo%20Time420s%20KEBAB%20%26%20COFFEE,%20saya%20ingin%20order" target="_blank">💬 Order via WhatsApp</a>
+
+</body>
+</html>
